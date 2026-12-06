@@ -140,6 +140,7 @@ Awesome-GPU
 - [**NVIDIA Nsight Compute**](https://developer.nvidia.com/nsight-compute)
 - [**SASSI**](https://github.com/NVlabs/SASSI/blob/master/doc/SASSI-Tutorial-Micro2015.pptx)
 - [**NVBit**](https://github.com/NVlabs/NVBit/releases)
+- [**gpu-carfax-lite**](https://github.com/pjrpjr/gpu-carfax-lite) - Zero-dependency Python CLI and browser grader for H100/A100 DCGM and nvidia-smi telemetry (HBM remapped rows, ECC errors, thermal Rth drift, NVLink, and PCIe link health) with fail-closed exit codes.
 
 ## Runtime
 
