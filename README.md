@@ -136,7 +136,7 @@ Awesome-GPU
 - [**Open|SpeedShop**](https://openspeedshop.org/)
 - [**HPCToolkit**](http://hpctoolkit.org/)
 - [**Ingero**](https://github.com/ingero-io/ingero) - eBPF-based GPU causal observability agent. Traces CUDA Runtime/Driver APIs via uprobes and host kernel events to build causal chains explaining GPU latency. <2% overhead, production-safe.
-- [**gpudyno**](https://github.com/Sudhendra/gpudyno) - Zero-GPU NVIDIA H200 SXM performance simulator, Speed-of-Light headroom analyzer, PyTorch FakeTensor VRAM/OOM tracer, compiler-IR CUDA/Triton kernel ranker, and bare-metal cloud GPU certifier.
+- [**gpudyno**](https://github.com/Sudhendra/gpudyno) - Zero-GPU NVIDIA B200/H200/H100/A100/L40S performance simulator (bare-metal calibrated), PyTorch FakeTensor VRAM/OOM tracer, live HuggingFace config.json serving SLA sizer, compiler-IR kernel ranker, and 60s cloud GPU certifier.
 - [**NVIDIA Nsight Systems**](https://developer.nvidia.com/nsight-systems)
 - [**NVIDIA Nsight Compute**](https://developer.nvidia.com/nsight-compute)
 - [**SASSI**](https://github.com/NVlabs/SASSI/blob/master/doc/SASSI-Tutorial-Micro2015.pptx)
