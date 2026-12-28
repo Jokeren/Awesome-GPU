@@ -160,6 +160,7 @@ Awesome-GPU
 - **PMBS'15**-[Performance Analysis of OpenMP on a GPU using a CORAL Proxy Application](https://dl.acm.org/citation.cfm?id=2832089)
 - **LLVM'15**-[Integrating GPU Support for OpenMP Ofﬂoading Directives into Clang](https://dl.acm.org/citation.cfm?id=2833161)
 - **LLVM'14**-[Coordinating GPU Threads for OpenMP 4.0 in LLVM](https://dl.acm.org/citation.cfm?id=2688364)
+- [**AMDA**](https://github.com/cleett/amda) - Clean-room CUDA-compatible runtime and compiler that runs unmodified CUDA binaries on AMD GPUs without ROCm.
 
 ### Programming Models
 
